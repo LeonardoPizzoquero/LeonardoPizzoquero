@@ -4,6 +4,9 @@
 🌱 Always learning and going deeper into Data Science<br>
 ⚡ Making the web a better place
 
+## 🎓 Course:
+I teach **[IA para Devs: domine a Inteligência Artificial aplicada ao desenvolvimento de software](https://plataformasolution.com.br/cursos/ia-para-devs-domine-a-inteligencia-artificial-aplicada-ao-desenvolvimento-de-software)**, a course for developers on applying AI to real software projects.
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/leonardo-pizzoquero)
 
