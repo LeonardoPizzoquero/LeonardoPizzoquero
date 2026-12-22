@@ -1,24 +1,26 @@
-# 💫 About Me:
-🚀 Full-stack Software Engineer building solutions, intelligent systems, and data-driven products<br>
-🤖 Passionate about applying **Generative AI** to solve real-world problems, from chatbots that serve thousands of users to automated translation tools<br>
-🌱 Always learning and going deeper into Data Science<br>
-⚡ Making the web a better place
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Random letters evolve into the name Leonardo Pizzoquero" width="100%">
+</picture>
 
-## 🎓 Course:
-I teach **[IA para Devs: domine a Inteligência Artificial aplicada ao desenvolvimento de software](https://plataformasolution.com.br/cursos/ia-para-devs-domine-a-inteligencia-artificial-aplicada-ao-desenvolvimento-de-software)**, a course for developers on applying AI to real software projects.
+I'm a software engineer in Piracicaba, Brazil, and I put AI into production: agentic RAG chatbots, LLM pipelines, computer vision.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/leonardo-pizzoquero)
+The header is a real run of a [small genetic algorithm](scripts/evolve_name.py). Letters mutate, the best version survives, and my name comes out. I use the same idea on harder problems: AI agents write new versions of an algorithm, a strict evaluator scores them, and the winner still has to pass a test it has never seen.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=LeonardoPizzoquero&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=LeonardoPizzoquero&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=LeonardoPizzoquero&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Things I've built
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=LeonardoPizzoquero&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
+| Project | What it does |
+|---|---|
+| [evolab](https://github.com/LeonardoPizzoquero/evolab) | An arena where AI agents evolve algorithms against strict evaluators |
+| [dejalog](https://github.com/LeonardoPizzoquero/dejalog) | Compresses logs and JSON lines several times smaller than xz or zstd, in Rust |
+| [e5-small-ptbr-qa](https://huggingface.co/LeonardoP/e5-small-ptbr-qa) | A small embedding model for questions in Brazilian Portuguese |
+| [brseek](https://github.com/LeonardoPizzoquero/brseek) | Keyword search made for Brazilian Portuguese |
+| [brpii](https://github.com/LeonardoPizzoquero/brpii) | Finds and masks personal data before you share a file or send it to an AI |
+| [brmatch](https://github.com/LeonardoPizzoquero/brmatch) | Finds the same person across messy records, and explains why |
+| [kerfplan](https://github.com/LeonardoPizzoquero/kerfplan) | Cuts bars and sheets with less waste. [Try it in the browser](https://kerfplan.leonardopizzoquero.dev) |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Most of them also run as MCP servers, so your AI agent can use them.
 
-## 🏆 Daily.dev
-<a href="https://app.daily.dev/LeonardoP"><img src="https://api.daily.dev/devcards/8624fd1587314795ae7a39e7f4cdab4f.png?r=k8v" width="400" alt="Leonardo Pizzoquero's Dev Card"/></a>
+## Elsewhere
+
+I write about how these projects were built, including what failed, on [my blog](https://www.leonardopizzoquero.dev/en/blog). I also teach [IA para Devs](https://plataformasolution.com.br/cursos/ia-para-devs-domine-a-inteligencia-artificial-aplicada-ao-desenvolvimento-de-software), a course in Portuguese on using AI in real software projects. You can find me on [LinkedIn](https://www.linkedin.com/in/leonardo-pizzoquero/).
